@@ -1,0 +1,19 @@
+{
+  "bankroll_inicial": 10000,
+  "bankroll_actual": 10000,
+  "apuestas": [
+    {
+      "id": 1,
+      "fecha": "2026-01-21 21:05",
+      "partido": "Villarreal vs Real Madrid",
+      "mercado": "Over 1.5 goles",
+      "cuota": 1.2,
+      "prob_modelo": 70.0,
+      "stake_pct": 3000.0,
+      "stake_dinero": 300000.0,
+      "ev": -16.0,
+      "resultado": "PENDIENTE",
+      "ganancia": 0
+    }
+  ]
+}
